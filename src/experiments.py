@@ -41,15 +41,15 @@ LAMBDA_FP = 5
 def load_environments():
 
     development = pd.read_csv(
-        "../data/development.csv"
+        "data/development.csv"
     )
 
     validation = pd.read_csv(
-        "../data/validation.csv"
+        "data/validation.csv"
     )
 
     test = pd.read_csv(
-        "../data/test.csv"
+        "data/test.csv"
     )
 
     return {
