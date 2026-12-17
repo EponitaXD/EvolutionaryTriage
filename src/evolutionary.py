@@ -12,7 +12,6 @@ from evaluation import (
     calculate_confusion_matrix,
     operational_loss,
     evaluate_policy,
-    run_random_search
 )
 
 
